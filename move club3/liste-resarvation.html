@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Liste réservations – MoveClub</title>
+    <link rel="stylesheet" href="liste-resarvation.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo"><a href="index.html">MoveClub</a></div>
+    <button class="account-btn" onclick="window.location.href='mon compte.html'">Mon compte</button>
+</header>
+
+<main class="container">
+    <h1>Mes réservations</h1>
+    <p class="subtitle">Consultez et gérez vos séances réservées</p>
+
+    <div class="filters">
+        <button class="filter active" onclick="filterReservations('today')">Aujourd’hui</button>
+        <button class="filter" onclick="filterReservations('week')">Cette semaine</button>
+        <button class="filter clear" onclick="filterReservations('all')">Toutes</button>
+    </div>
+
+    <div id="reservations-list">
+        <!-- Les réservations seront chargées dynamiquement -->
+    </div>
+</main>
+
+<footer class="footer">
+    © 2025 MoveClub — Tous droits réservés  
+    <span>Mentions légales · Politique de confidentialité</span>
+</footer>
+
+<script src="liste-resarvation.js"></script>
+<script>
+// Script ajouté pour déboguer les liens
+document.addEventListener('DOMContentLoaded', () => {
+    const user = JSON.parse(localStorage.getItem('currentUser'));
+    const btn = document.querySelector('.account-btn');
+    if (user) {
+        btn.textContent = 'Mon compte';
+        btn.onclick = () => {
+            console.log('Redirection vers mon-compte.html');
+            window.location.href = 'mon compte.html';
+        };
+    } else {
+        btn.textContent = 'Connexion';
+        btn.onclick = () => {
+            console.log('Redirection vers connexion.html');
+            window.location.href = 'connexion.html';
+        };
+    }
+});
+</script>
+</body>
+</html>

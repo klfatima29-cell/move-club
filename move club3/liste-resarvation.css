@@ -1,0 +1,166 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #d8e0ff 0%, #c6d3ff 30%, #d6e6ff 55%, #ffd0a8 80%, #ffb981 100%);
+    color: #1f2937;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+}
+
+.logo a {
+    text-decoration: none;
+    color: #1e3a8a;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.account-btn {
+    background: #f97316;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 40px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #6b7280;
+    margin-bottom: 20px;
+}
+
+.filters {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.filter {
+    padding: 10px 16px;
+    border-radius: 10px;
+    border: none;
+    background: #e0e7ff;
+    cursor: pointer;
+}
+
+.filter.active {
+    background: #c7d2fe;
+    font-weight: 600;
+}
+
+.filter.clear {
+    background: transparent;
+    color: #6b7280;
+}
+
+.card {
+    display: flex;
+    align-items: center;
+    background: white;
+    border-radius: 20px;
+    padding: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.card img {
+    width: 200px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.card-content {
+    flex: 1;
+    padding: 0 20px;
+}
+
+.card-content h2 {
+    font-size: 22px;
+    margin-bottom: 6px;
+}
+
+.card-content p {
+    color: #6b7280;
+    margin-bottom: 6px;
+}
+
+.location {
+    font-size: 14px;
+    color: #374151;
+}
+
+.card-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-end;
+}
+
+.status {
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.confirmed {
+    background: #d1fae5;
+    color: #065f46;
+}
+
+.finished {
+    background: #e5e7eb;
+    color: #374151;
+}
+
+.canceled {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.cancel-btn {
+    background: #f97316;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.footer {
+    text-align: center;
+    padding: 30px;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    .card {
+        flex-direction: column;
+        text-align: center;
+    }
+    .card img {
+        width: 100%;
+        height: auto;
+    }
+}

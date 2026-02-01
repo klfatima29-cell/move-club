@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>MoveClub</title>
+    <link rel="stylesheet" href="accueil.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">MoveClub</div>
+    <nav>
+        <a href="#Coach">Coach</a>
+        <a href="#seance">Séance</a>
+        <a href="#localisation">Localisation</a>
+        <a href="#contact">Contact</a>
+        <a href="connexion.html" class="btn-login">Connexion</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <p class="welcome">Bienvenue chez <strong>MoveClub</strong></p>
+        <h1>
+            Réservez votre séance<br>
+            de sport en ligne —
+            <span>facilement</span>
+        </h1>
+        <p class="description">
+            Choisissez votre coach, l’heure et le type
+            d'entraînement. Des séances collectives
+            adaptées à tous les niveaux.
+        </p>
+        <a href="planning.html" class="btn-main">Réserver maintenant</a>
+    </div>
+</section>
+
+<section class="about" id="Coach">
+    <h2>À propos</h2>
+    <button id="view-coaches-btn" class="btn-main">Voir les Coaches →</button>
+    <div class="coaches" id="coaches-container" style="display: none;">
+        <!-- Coaches chargés dynamiquement -->
+    </div>
+    <button id="add-coach-btn" class="btn-main" style="display: none;">Ajouter un Coach</button>
+</section>
+
+<section class="sessions" id="seance">
+    <h2>Nos séances</h2>
+    <button id="view-sessions-btn" class="btn-main">Voir les Séances →</button>
+    <div class="session-cards" id="sessions-container" style="display: none;">
+        <!-- Séances chargées dynamiquement -->
+    </div>
+    <button id="add-session-btn" class="btn-main" style="display: none;">Ajouter une Séance</button>
+</section>
+
+<section class="localisation" id="localisation">
+    <h2>Où nous trouver</h2>
+    <p>Consultez la localisation de nos centres de sport</p>
+    <a href="https://maps.google.com/?q=Fernand+Ville,+Bir+El+DJir,+Oran" target="_blank" class="btn-localisation">Voir Localisation</a>
+</section>
+
+<section class="contact-section" id="contact">
+    <h2>Contact</h2>
+    <p>Une question ? Besoin d’informations ? Contactez-nous.</p>
+    <div class="contact-cards">
+        <div class="contact-card">
+            <h4>📞 Téléphone</h4>
+            <p id="phone">+213 551 55 72</p>
+        </div>
+        <div class="contact-card">
+            <h4>📧 Email</h4>
+            <p id="email">moveclub@gmail.com</p>
+        </div>
+        <div class="contact-card">
+            <h4>📍 Adresse</h4>
+            <p id="address">Fernand Ville / Bir El Djir / Oran</p>
+        </div>
+    </div>
+    <div id="admin-panel" style="display: none;"> <!-- Visible seulement pour admin -->
+        <h3>Panneau Admin</h3>
+        <button id="edit-contact-btn">Modifier Contact</button>
+    </div>
+</section>
+
+<!-- Modals for adding coach, session, and editing contact -->
+<div id="add-coach-modal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('add-coach-modal')">&times;</span>
+        <h3>Ajouter un Coach</h3>
+        <form id="add-coach-form">
+            <label for="coach-name">Nom :</label>
+            <input type="text" id="coach-name" required>
+            <label for="coach-stars">Étoiles :</label>
+            <input type="text" id="coach-stars" required>
+            <label for="coach-desc">Description :</label>
+            <textarea id="coach-desc" required></textarea>
+            <label for="coach-img">URL Image (optionnel) :</label>
+            <input type="url" id="coach-img">
+            <button type="submit" class="btn-main">Ajouter</button>
+        </form>
+    </div>
+</div>
+
+<div id="add-session-modal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('add-session-modal')">&times;</span>
+        <h3>Ajouter une Séance</h3>
+        <form id="add-session-form">
+            <label for="session-title">Titre :</label>
+            <input type="text" id="session-title" required>
+            <label for="session-desc">Description :</label>
+            <textarea id="session-desc" required></textarea>
+            <label for="session-img">URL Image :</label>
+            <input type="url" id="session-img" required>
+            <button type="submit" class="btn-main">Ajouter</button>
+        </form>
+    </div>
+</div>
+
+<div id="edit-contact-modal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('edit-contact-modal')">&times;</span>
+        <h3>Modifier Contact</h3>
+        <form id="edit-contact-form">
+            <label for="edit-phone">Téléphone :</label>
+            <input type="text" id="edit-phone" required>
+            <label for="edit-email">Email :</label>
+            <input type="email" id="edit-email" required>
+            <label for="edit-address">Adresse :</label>
+            <textarea id="edit-address" required></textarea>
+            <button type="submit" class="btn-main">Modifier</button>
+        </form>
+    </div>
+</div>
+
+<footer>
+    <p>© 2025 MoveClub — Tous droits réservés</p>
+    <div>
+        <a href="#">Mentions légales</a>
+        <a href="#">Politique de confidentialité</a>
+    </div>
+</footer>
+
+<script src="accueil.js"></script>
+</body>
+</html>

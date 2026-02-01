@@ -1,0 +1,409 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #d8e0ff 0%, #c6d3ff 30%, #d6e6ff 55%, #ffd0a8 80%, #ffb981 100%);
+    color: #243a6f;
+    min-height: 100vh;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.navbar nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #243a6f;
+    font-weight: 500;
+}
+
+.btn-login {
+    background: linear-gradient(90deg, #f97316, #fb923c);
+    color: white;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.hero {
+    height: calc(100vh - 80px);
+    background: url("image/hero-sport.png") center/cover no-repeat;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.10);
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 550px;
+    margin-left: 70px;
+    color: #1d2b53;
+}
+
+.welcome {
+    margin-bottom: 15px;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    font-weight: bold;
+    line-height: 1.3;
+}
+
+.hero-content h1 span {
+    color: #f28c28;
+}
+
+.description {
+    margin: 20px 0;
+    color: #555;
+    line-height: 1.6;
+}
+
+.btn-main {
+    background: #f28c28;
+    color: white;
+    border: none;
+    padding: 12px 26px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.3s;
+}
+
+.btn-main:hover {
+    background: #e06f00;
+    transform: translateY(-2px);
+}
+
+.about {
+    padding: 60px;
+}
+
+.coaches {
+    display: flex;
+    gap: 30px;
+    margin-top: 30px;
+    flex-direction: row; /* Horizontal layout */
+    overflow-x: auto; /* Allow horizontal scrolling if needed */
+}
+
+.card {
+    background: linear-gradient(180deg, rgba(255,255,255,0.9) 0%, rgba(235,240,255,0.9) 100%);
+    border-radius: 18px;
+    padding: 20px;
+    width: 300px; /* Fixed width for horizontal layout */
+    position: relative;
+    flex-shrink: 0; /* Prevent shrinking */
+}
+
+.card img {
+    width: 100%;
+    border-radius: 14px;
+}
+
+.card h3 {
+    margin: 10px 0;
+}
+
+.stars {
+    color: #f97316;
+}
+
+.admin-buttons {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    display: flex;
+    gap: 5px;
+}
+
+.admin-buttons button {
+    background: #f97316;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.admin-buttons button:hover {
+    background: #e06f00;
+}
+
+.sessions {
+    padding: 60px;
+}
+
+.session-cards {
+    display: flex;
+    gap: 30px;
+    margin-top: 30px;
+    flex-direction: row; /* Horizontal layout */
+    overflow-x: auto; /* Allow horizontal scrolling if needed */
+}
+
+.session {
+    display: flex;
+    background: linear-gradient(180deg, rgba(255,255,255,0.9) 0%, rgba(235,240,255,0.9) 100%);
+    border-radius: 18px;
+    padding: 20px;
+    width: 300px; /* Fixed width for horizontal layout */
+    min-height: 200px;
+    flex-direction: column;
+    position: relative;
+    flex-shrink: 0; /* Prevent shrinking */
+}
+
+.session img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.session .admin-buttons {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    display: flex;
+    gap: 5px;
+}
+
+.session .admin-buttons button {
+    background: #f97316;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.session .admin-buttons button:hover {
+    background: #e06f00;
+}
+
+.localisation {
+    text-align: center;
+    margin: 60px auto;
+    padding: 40px 20px;
+}
+
+.localisation h2 {
+    font-size: 32px;
+    color: #1f2b6c;
+    margin-bottom: 10px;
+}
+
+.localisation p {
+    color: #555;
+    margin-bottom: 25px;
+}
+
+.btn-localisation {
+    display: inline-block;
+    background: #f57c00;
+    color: #fff;
+    padding: 14px 30px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.btn-localisation:hover {
+    background: #e06f00;
+    transform: translateY(-2px);
+}
+
+.contact-section {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.contact-section h2 {
+    font-size: 34px;
+    color: #1f2b6c;
+    margin-bottom: 10px;
+}
+
+.contact-section p {
+    color: #555;
+    margin-bottom: 40px;
+}
+
+.contact-cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.contact-card {
+    background: #ffffff;
+    width: 260px;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    transition: 0.3s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-6px);
+}
+
+.contact-card h4 {
+    color: #f57c00;
+    margin-bottom: 10px;
+}
+
+.contact-card p {
+    color: #333;
+    font-weight: 500;
+}
+
+footer {
+    padding: 30px 60px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+}
+
+@media (max-width: 900px) {
+    .hero-content {
+        margin: 0 auto;
+        text-align: center;
+        padding: 40px 20px;
+    }
+    .hero::before {
+        background: rgba(255,255,255,0.85);
+    }
+    .coaches, .session-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+    .card, .session {
+        width: 100%;
+        max-width: 400px;
+    }
+}
+
+#admin-panel {
+    margin-top: 20px;
+    text-align: center;
+}
+
+#admin-panel button {
+    margin: 5px;
+    padding: 10px;
+    background: #f97316;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+#admin-panel button:hover {
+    background: #e06f00;
+}
+
+/* Amélioration du style pour les boutons d'ajout */
+#add-coach-btn, #add-session-btn {
+    margin-top: 20px;
+    font-weight: bold;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 15% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%;
+    max-width: 500px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close:hover,
+.close:focus {
+    color: black;
+    text-decoration: none;
+}
+
+.modal form {
+    display: flex;
+    flex-direction: column;
+}
+
+.modal label {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.modal input,
+.modal textarea {
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.modal textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.modal button {
+    margin-top: 20px;
+    align-self: center;
+}

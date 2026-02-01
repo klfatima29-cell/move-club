@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>MoveClub - Planning</title>
+    <link rel="stylesheet" href="planning.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<div class="page">
+    <div class="header">
+        <div class="logo"><a href="index.html">MoveClub</a></div>
+        <div class="title">Planning</div>
+        <div><a href="mon compte.html" class="account-btn">Mon compte</a></div>
+    </div>
+
+    <div class="planning">
+        <div class="time-row">
+            <div></div>
+            <div>9:00 - 12:00</div>
+            <div>12:00 - 15:00</div>
+            <div>15:00 - 18:00</div>
+            <div>18:00 - 21:00</div>
+        </div>
+
+        <div class="grid">
+            <!-- Samedi -->
+            <div class="day">Samedi</div>
+            <div class="cell">
+                <div class="activity" onclick="togglePopup('popup-yoga')">
+                    <div class="icon">🧘</div>
+                    <div class="activity-text">
+                        <strong>Yoga</strong><br>
+                        Samedi · 9:00 - 12:00
+                    </div>
+                    <div class="popup" id="popup-yoga">
+                        <span class="status">Disponible</span>
+                        <h3>Yoga</h3>
+                        <p>Samedi 9:00-12:00</p>
+                        <p>Salle A</p>
+                        <p>Coach : Marie</p>
+                        <button class="reserve"
+                            onclick="event.stopPropagation(); reserve('Yoga','Samedi 9:00-12:00','Salle A','Marie','popup-yoga')">
+                            Réserver
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+
+            <!-- Dimanche -->
+            <div class="day">Dimanche</div>
+            <div class="cell">
+                <div class="activity" onclick="togglePopup('popup-natation')">
+                    <div class="icon">🏊</div>
+                    <div class="activity-text"><strong>Natation</strong></div>
+                    <div class="popup" id="popup-natation">
+                        <span class="status">Disponible</span>
+                        <h3>Natation</h3>
+                        <p>Dimanche 9:00-12:00</p>
+                        <p>Piscine</p>
+                        <p>Coach : Jean</p>
+                        <button class="reserve"
+                            onclick="event.stopPropagation(); reserve('Natation','Dimanche 9:00-12:00','Piscine','Jean','popup-natation')">
+                            Réserver
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="cell"></div>
+            <div class="cell">
+                <div class="activity kickboxing" onclick="togglePopup('popup-kickboxing')">
+                    🥊 Kick boxing
+                    <div class="popup" id="popup-kickboxing">
+                        <span class="status">Disponible</span>
+                        <h3>Kick boxing</h3>
+                        <p>Dimanche 15:00-18:00</p>
+                        <p>Salle C</p>
+                        <p>Coach : Ahmed</p>
+                        <button class="reserve"
+                            onclick="event.stopPropagation(); reserve('Kick boxing','Dimanche 15:00-18:00','Salle C','Ahmed','popup-kickboxing')">
+                            Réserver
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="cell"></div>
+
+            <!-- Lundi à Jeudi (ajout de séances pour plus de contenu) -->
+            <div class="day">Lundi</div>
+            <div class="cell">
+                <div class="activity" onclick="togglePopup('popup-crossfit-lundi')">
+                    <div class="icon">🏋️</div>
+                    <div class="activity-text"><strong>Crossfit</strong></div>
+                    <div class="popup" id="popup-crossfit-lundi">
+                        <span class="status">Disponible</span>
+                        <h3>Crossfit</h3>
+                        <p>Lundi 9:00-12:00</p>
+                        <p>Salle B</p>
+                        <p>Coach : Walid</p>
+                        <button class="reserve"
+                            onclick="event.stopPropagation(); reserve('Crossfit','Lundi 9:00-12:00','Salle B','Walid','popup-crossfit-lundi')">
+                            Réserver
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+
+            <div class="day">Mardi</div>
+            <div class="cell"></div>
+            <div class="cell">
+                <div class="activity" onclick="togglePopup('popup-yoga-mardi')">
+                    <div class="icon">🧘</div>
+                    <div class="activity-text"><strong>Yoga</strong></div>
+                    <div class="popup" id="popup-yoga-mardi">
+                        <span class="status">Disponible</span>
+                        <h3>Yoga</h3>
+                        <p>Mardi 12:00-15:00</p>
+                        <p>Salle A</p>
+                        <p>Coach : Yoga Canastal</p>
+                        <button class="reserve"
+                            onclick="event.stopPropagation(); reserve('Yoga','Mardi 12:00-15:00','Salle A','Yoga Canastal','popup-yoga-mardi')">
+                            Réserver
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+
+            <div class="day">Mercredi</div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell">
+                <div class="activity" onclick="togglePopup('popup-natation-mercredi')">
+                    <div class="icon">🏊</div>
+                    <div class="activity-text"><strong>Natation</strong></div>
+                    <div class="popup" id="popup-natation-mercredi">
+                        <span class="status">Disponible</span>
+                        <h3>Natation</h3>
+                        <p>Mercredi 15:00-18:00</p>
+                        <p>Piscine</p>
+                        <p>Coach : Faiz</p>
+                        <button class="reserve"
+                            onclick="event.stopPropagation(); reserve('Natation','Mercredi 15:00-18:00','Piscine','Faiz','popup-natation-mercredi')">
+                            Réserver
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="cell"></div>
+
+            <div class="day">Jeudi</div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell">
+                <div class="activity" onclick="togglePopup('popup-crossfit-jeudi')">
+                    <div class="icon">🏋️</div>
+                    <div class="activity-text"><strong>Crossfit</strong></div>
+                    <div class="popup" id="popup-crossfit-jeudi">
+                        <span class="status">Disponible</span>
+                        <h3>Crossfit</h3>
+                        <p>Jeudi 18:00-21:00</p>
+                        <p>Salle B</p>
+                        <p>Coach : Walid</p>
+                        <button class="reserve"
+                            onclick="event.stopPropagation(); reserve('Crossfit','Jeudi 18:00-21:00','Salle B','Walid','popup-crossfit-jeudi')">
+                            Réserver
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="button-container">
+            <a href="liste-resarvation.html" class="view-reservations">Voir les réservations</a>
+        </div>
+    </div>
+</div>
+
+<script src="planning.js"></script>
+</body>
+</html>

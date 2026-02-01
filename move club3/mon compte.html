@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Mon compte - MoveClub</title>
+    <link rel="stylesheet" href="mon compte.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo"><a href="index.html">MoveClub</a></div>
+    <nav>
+        <a href="planning.html">Planning</a>
+        <a href="liste-resarvation.html">Réservations</a>
+        <div id="coach-panel" style="display: none;">
+            <button id="modify-session-btn">Modifier Séance</button>
+            <button id="cancel-session-btn">Annuler Séance</button>
+        </div>
+        <div id="admin-panel" style="display: none;">
+            <button id="manage-sessions-btn">Gérer Séances</button>
+            <button id="view-all-reservations-btn">Voir Toutes Réservations</button>
+        </div>
+        <button class="logout-btn" onclick="logout()">Déconnexion</button>  <!-- Remis onclick pour test -->
+    </nav>
+</header>
+
+<main class="container">
+    <h1>Mon compte</h1>
+    <p class="subtitle">Gérez vos informations personnelles</p>
+
+    <form id="profileForm" class="profile-form">
+        <div class="form-group">
+            <label for="name">Nom complet</label>
+            <input type="text" id="name" required>
+        </div>
+        <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" required>
+        </div>
+        <div class="form-group">
+            <label for="password">Nouveau mot de passe (laisser vide pour ne pas changer)</label>
+            <input type="password" id="password">
+        </div>
+        <button type="submit" class="save-btn">Enregistrer les modifications</button>
+    </form>
+
+    <div class="stats">
+        <h2>Mes statistiques</h2>
+        <p>Réservations totales : <span id="totalReservations">0</span></p>
+        <p>Réservations confirmées : <span id="confirmedReservations">0</span></p>
+    </div>
+</main>
+
+<footer class="footer">
+    © 2025 MoveClub — Tous droits réservés  
+    <span>Mentions légales · Politique de confidentialité</span>
+</footer>
+
+<script src="mon compte.js"></script>
+<script>
+function logout() {
+    localStorage.removeItem('currentUser');
+    alert('Déconnexion réussie.');
+    window.location.href = 'index.html';
+}
+</script>
+</body>
+</html>
